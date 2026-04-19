@@ -24,24 +24,36 @@ const comparisonRight = [
   "Create in seconds",
 ];
 
+const heroDashboardSrc =
+  "https://images.unsplash.com/photo-1763718528755-4bca23f82ac3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080";
+
 const workflowSteps = [
   {
     id: "01",
     title: "Record Your Product",
     description:
       "Capture your screen, application, or workflow with a lightweight recorder. No technical setup required.",
+    imageSrc:
+      "https://images.unsplash.com/photo-1686061592689-312bbfb5c055?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    imageAlt: "Record Your Product",
   },
   {
     id: "02",
     title: "AI Enhances Automatically",
     description:
       "AI adds hotspots, polished narration, and branching paths so your demo is ready to share quickly.",
+    imageSrc:
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    imageAlt: "AI Enhances Automatically",
   },
   {
     id: "03",
     title: "Share and Track",
     description:
       "Publish by link, embed in docs, or show in-app and track engagement to qualify interest.",
+    imageSrc:
+      "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    imageAlt: "Share & Track",
   },
 ];
 
@@ -220,7 +232,9 @@ function App() {
                   <span />
                   <span />
                 </div>
-                <div className="mock-content" />
+                <div className="mock-content">
+                  <img src={heroDashboardSrc} alt="Interactive demo dashboard" />
+                </div>
               </div>
               <div className="score-card">
                 <strong>87%</strong>
@@ -307,7 +321,9 @@ function App() {
                     <h3>{step.title}</h3>
                     <p>{step.description}</p>
                   </div>
-                  <div className="workflow-visual" />
+                  <div className="workflow-visual">
+                    <img src={step.imageSrc} alt={step.imageAlt} />
+                  </div>
                 </article>
               ))}
             </div>
